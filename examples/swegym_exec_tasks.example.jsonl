@@ -1,0 +1,1 @@
+{"task_id":"toy_pytest_fix","prompt":"Fix the failing pytest in this repository. Use shell commands to inspect and edit files, then run the tests.","repo_path":"toy_repo","test_cmd":"pytest -q","verifier_cmd":"pytest -q","timeout_seconds":30,"max_turns":8}

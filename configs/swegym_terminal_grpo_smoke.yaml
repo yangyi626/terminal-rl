@@ -1,0 +1,32 @@
+env:
+  dataset: "/j02054/workspace/yangyi/terminal-rl/examples/swegym_exec_tasks.example.jsonl"
+  workspace_root: "/tmp/swegym-grpo-workspaces"
+  task_id: "toy_pytest_fix"
+  group_size: 1
+  batch_size: 1
+  ensure_scores_are_not_same: false
+  total_steps: 5
+  steps_per_eval: 1
+  max_num_workers_per_node: 1
+  max_token_length: 16384
+  max_turns: 8
+  max_generation_tokens: 1024
+  temperature: 0.8
+  top_p: 0.95
+  use_wandb: false
+  wandb_name: "swegym-terminal-grpo-smoke"
+  include_messages: true
+  tokenizer_name: "/j02054/workspace/yangyi/LlamaFactory/saves/qwen35-4b/merged/swegym_openhands_sft_success"
+  rollout_server_url: "http://127.0.0.1:8000"
+  save_trajectories_path: "/j02054/workspace/yangyi/terminal-rl/reports/swegym_grpo_smoke_trajectories.jsonl"
+
+openai:
+  - model_name: "swegym-openhands-sft"
+    base_url: "http://127.0.0.1:8000/v1"
+    api_key: "local"
+    server_type: "openai"
+    weight: 1.0
+    num_requests_for_eval: 4
+
+slurm: false
+testing: false

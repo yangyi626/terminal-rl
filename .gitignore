@@ -1,0 +1,60 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+ENV/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# SWE-Gym data and local checkouts
+data/
+
+# Runtime logs and generated reports
+logs/
+reports/
+
+# Training outputs and model artifacts
+trained_model_checkpoints/
+checkpoints/
+saves/
+outputs/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log
+*.pid
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
